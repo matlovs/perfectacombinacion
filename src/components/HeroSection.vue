@@ -14,12 +14,12 @@
 <div class="actions">
         <a href="#two" class="button primary">Scopri i corsi</a>
         <a
-          href="/docs/VOLANTINO-STAGIONE-2025-2026.pdf"
+          href="/docs/VOLANTINO-STAGIONE-2026-2027.pdf"
           target="_blank"
           rel="noopener"
           class="button outline"
         >
-          Volantino 25/26
+          Volantino 26/27
         </a>
       </div>
     </div>

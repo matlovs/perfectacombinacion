@@ -4,7 +4,7 @@
     <p>Perfecta Combinacion nasce dalla passione per la danza latinoamericana e caraibica. Il nostro obiettivo è trasmettere la gioia del ballo in un ambiente accogliente e divertente, adatto a tutti i livelli, dai principianti assoluti a chi vuole perfezionare la propria tecnica.</p>
     <div class="actions">
       <a
-        href="/docs/VOLANTINO-STAGIONE-2025-2026.pdf"
+        href="/docs/VOLANTINO-STAGIONE-2026-2027.pdf"
         download
         class="button outline"
       >

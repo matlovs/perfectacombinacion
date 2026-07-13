@@ -15,11 +15,11 @@
         </p>
         <div class="actions">
           <a
-            href="/docs/VOLANTINO-STAGIONE-2025-2026.pdf"
+            href="/docs/VOLANTINO-STAGIONE-2026-2027.pdf"
             download
             class="button primary"
           >
-            <i class="fa fa-download"></i> Scarica il volantino – Stagione 2025/2026
+            <i class="fa fa-download"></i> Scarica il volantino – Stagione 2026/2027
           </a>
         </div>
       </div>

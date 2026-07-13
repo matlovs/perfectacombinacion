@@ -4,13 +4,13 @@
     "corso": "Caraibico Base",
     "sottotitolo": "Salsa e Bachata",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano",        "sede": "Via P. Picasso 25",        "orario": "20:55" },
-      { "giorno": "Lunedì",    "città": "Legnano",        "sede": "Via S. Quasimodo 18",      "orario": "20:50" },
-      { "giorno": "Martedì",   "città": "Busto Arsizio",  "sede": "Via Don Albertario 10",    "orario": "20:20" },
-      { "giorno": "Martedì",   "città": "Legnano",        "sede": "Via S. Quasimodo 18",      "orario": "21:45" },
-      { "giorno": "Mercoledì", "città": "Legnano",        "sede": "Via S. Quasimodo 18",      "orario": "20:45" },
-      { "giorno": "Mercoledì", "città": "Busto Arsizio",  "sede": "Via Del Bosco 41",         "orario": "21:10" },
-      { "giorno": "Venerdì",   "città": "Legnano",        "sede": "Via S. Bernardino 45",     "orario": "17:00" }
+      { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via S. Quasimodo 18",   "orario": "20:55" },
+      { "giorno": "Martedì",   "città": "Legnano",       "sede": "Via S. Quasimodo 18",   "orario": "20:50" },
+      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Don Albertario 10", "orario": "21:00" },
+      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via S. Quasimodo 18",   "orario": "21:00" },
+      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via S. Bernardino 45",  "orario": "21:00" },
+      { "giorno": "Venerdì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",      "orario": "21:10" },
+      { "giorno": "Sabato",    "città": "Legnano",       "sede": "Via P. Picasso 25",     "orario": "17:00" }
     ]
   },
   {
@@ -18,11 +18,11 @@
     "corso": "Caraibico Intermedio 1",
     "sottotitolo": "Salsa e Bachata · 1 anno di esperienza",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via S. Quasimodo 18",    "orario": "21:40" },
-      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Don Albertario 10",  "orario": "21:10" },
-      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via S. Quasimodo 18",    "orario": "21:00" },
-      { "giorno": "Giovedì",   "città": "Legnano",       "sede": "Via S. Quasimodo 18",    "orario": "20:45" },
-      { "giorno": "Sabato",    "città": "Legnano",       "sede": "Via P. Picasso 25",      "orario": "17:50" }
+      { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via S. Quasimodo 18",   "orario": "21:45" },
+      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Don Albertario 10", "orario": "21:50" },
+      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via S. Quasimodo 18",   "orario": "21:45" },
+      { "giorno": "Venerdì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",      "orario": "22:00" },
+      { "giorno": "Sabato",    "città": "Legnano",       "sede": "Via P. Picasso 25",     "orario": "17:50" }
     ]
   },
   {
@@ -30,11 +30,11 @@
     "corso": "Caraibico Intermedio 2",
     "sottotitolo": "Salsa e Bachata · 2 anni di esperienza",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via S. Quasimodo 18",  "orario": "22:30" },
-      { "giorno": "Martedì",   "città": "Legnano",       "sede": "Via S. Bernardino 45", "orario": "20:50" },
-      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via P. Picasso 25",    "orario": "21:30" },
-      { "giorno": "Venerdì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",     "orario": "22:00" },
-      { "giorno": "Sabato",    "città": "Legnano",       "sede": "Via P. Picasso 25",    "orario": "18:40" }
+      { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via S. Quasimodo 18",  "orario": "22:30" },
+      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via S. Quasimodo 18",  "orario": "21:40" },
+      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Bernardino 45", "orario": "21:45" },
+      { "giorno": "Giovedì",   "città": "Legnano", "sede": "Via S. Quasimodo 18",  "orario": "20:00" },
+      { "giorno": "Sabato",    "città": "Legnano", "sede": "Via P. Picasso 25",    "orario": "18:40" }
     ]
   },
   {
@@ -42,9 +42,9 @@
     "corso": "Caraibico Avanzato",
     "sottotitolo": "Salsa · 3 anni di esperienza",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via P. Picasso 25",    "orario": "22:30" },
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25",    "orario": "22:30" },
-      { "giorno": "Giovedì",   "città": "Legnano", "sede": "Via S. Quasimodo 18",  "orario": "20:20" }
+      { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via P. Picasso 25",   "orario": "22:30" },
+      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "22:30" },
+      { "giorno": "Giovedì",   "città": "Legnano", "sede": "Via P. Picasso 25",   "orario": "20:10" }
     ]
   },
   {
@@ -53,8 +53,8 @@
     "sottotitolo": "Almeno 1 anno di esperienza in bachata",
     "lezioni": [
       { "giorno": "Lunedì",  "città": "Legnano", "sede": "Via P. Picasso 25",   "orario": "20:50" },
-      { "giorno": "Martedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "21:40" },
-      { "giorno": "Giovedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:00" }
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:00" },
+      { "giorno": "Giovedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:50" }
     ]
   },
   {
@@ -68,11 +68,19 @@
   },
   {
     "categoria": "Area Latina",
-    "corso": "Salsa Cubana",
-    "sottotitolo": "Livello open · almeno 1 anno di esperienza",
+    "corso": "Salsa Cubana / Rueda",
+    "sottotitolo": "Almeno 1 anno di esperienza in salsa",
     "lezioni": [
-      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via S. Quasimodo 18",  "orario": "20:00" },
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Bernardino 45", "orario": "22:15" }
+      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via S. Quasimodo 18",  "orario": "21:45" },
+      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Bernardino 45", "orario": "22:30" }
+    ]
+  },
+  {
+    "categoria": "Area Latina",
+    "corso": "Latino Americano Adulti",
+    "sottotitolo": "",
+    "lezioni": [
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "22:30" }
     ]
   },
   {
@@ -80,7 +88,7 @@
     "corso": "Tango Argentino Base",
     "sottotitolo": "Con il Maestro Alessandro Antonucci",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "21:40" }
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "21:10" }
     ]
   },
   {
@@ -88,26 +96,17 @@
     "corso": "Tango Argentino Intermedio/Avanzato",
     "sottotitolo": "Con il Maestro Alessandro Antonucci",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "22:30" }
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "22:00" }
     ]
   },
   {
     "categoria": "Liscio e Ballo da Sala",
-    "corso": "Liscio Principianti",
+    "corso": "Liscio Base",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",       "orario": "20:40" },
-      { "giorno": "Giovedì", "città": "Busto Arsizio", "sede": "Via Don Albertario 10",  "orario": "21:00" },
-      { "giorno": "Venerdì", "città": "Legnano",        "sede": "Via P. Picasso 25",      "orario": "20:50" }
-    ]
-  },
-  {
-    "categoria": "Liscio e Ballo da Sala",
-    "corso": "Liscio Base 2° Anno",
-    "sottotitolo": "",
-    "lezioni": [
-      { "giorno": "Lunedì",    "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "22:10" },
-      { "giorno": "Mercoledì", "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "21:40" }
+      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",    "orario": "21:30" },
+      { "giorno": "Giovedì", "città": "Legnano",       "sede": "Via S. Quasimodo 18", "orario": "21:40" },
+      { "giorno": "Venerdì", "città": "Legnano",       "sede": "Via P. Picasso 25",   "orario": "20:50" }
     ]
   },
   {
@@ -115,8 +114,8 @@
     "corso": "Liscio Intermedio",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "21:30" },
-      { "giorno": "Venerdì", "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "21:40" }
+      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "20:40" },
+      { "giorno": "Venerdì", "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "21:40" }
     ]
   },
   {
@@ -133,8 +132,8 @@
     "corso": "Liscio Avanzato",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Mercoledì", "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "20:50" },
-      { "giorno": "Giovedì",   "città": "Busto Arsizio",  "sede": "Via Del Bosco 41",  "orario": "22:10" }
+      { "giorno": "Lunedì",    "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "22:10" },
+      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "20:50" }
     ]
   },
   {
@@ -148,10 +147,10 @@
   },
   {
     "categoria": "Liscio e Ballo da Sala",
-    "corso": "Cumbia / Latino",
-    "sottotitolo": "",
+    "corso": "Perfezionamento Tecnica e Postura",
+    "sottotitolo": "Liscio e ballo da sala",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41", "orario": "22:20" }
+      { "giorno": "Giovedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41", "orario": "22:10" }
     ]
   },
   {
@@ -159,10 +158,11 @@
     "corso": "Balli di Gruppo 1° Anno",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Busto Arsizio", "sede": "Via Del Bosco 41",       "orario": "18:50" },
-      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Don Albertario 10",  "orario": "19:30" },
-      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",       "orario": "19:50" },
-      { "giorno": "Mercoledì", "città": "Legnano",        "sede": "Via S. Bernardino 45",   "orario": "20:00" }
+      { "giorno": "Lunedì",    "città": "Busto Arsizio", "sede": "Via Del Bosco 41",      "orario": "18:50" },
+      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Don Albertario 10", "orario": "20:00" },
+      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",      "orario": "19:55" },
+      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via S. Bernardino 45",  "orario": "19:10" },
+      { "giorno": "Venerdì",   "città": "Legnano",       "sede": "Via P. Picasso 25",     "orario": "19:10" }
     ]
   },
   {
@@ -170,10 +170,9 @@
     "corso": "Balli di Gruppo 2° Anno",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "19:50" },
-      { "giorno": "Martedì",   "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "20:00" },
-      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "20:40" },
-      { "giorno": "Venerdì",   "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "19:10" }
+      { "giorno": "Martedì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",     "orario": "19:00" },
+      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",     "orario": "20:45" },
+      { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via S. Bernardino 45", "orario": "20:00" }
     ]
   },
   {
@@ -181,7 +180,7 @@
     "corso": "Balli di Gruppo 3° Anno",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41", "orario": "19:00" },
+      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41", "orario": "19:50" },
       { "giorno": "Venerdì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41", "orario": "19:30" }
     ]
   },
@@ -199,16 +198,16 @@
     "corso": "Boogie Woogie",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Busto Arsizio", "sede": "Via Don Albertario 10", "orario": "22:00" }
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "21:00" }
     ]
   },
   {
     "categoria": "Balli di Gruppo",
-    "corso": "Country Line Dance",
+    "corso": "Swing Base",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì", "città": "Legnano",        "sede": "Via S. Quasimodo 18",   "orario": "21:00" },
-      { "giorno": "Giovedì", "città": "Busto Arsizio",  "sede": "Via Don Albertario 10", "orario": "20:10" }
+      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25",   "orario": "21:40" },
+      { "giorno": "Venerdì",   "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:00" }
     ]
   },
   {
@@ -217,18 +216,10 @@
     "sottotitolo": "",
     "lezioni": [
       { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "20:00" },
-      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "19:10" },
+      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "19:10 (media intensità)" },
       { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "20:00" },
-      { "giorno": "Giovedì",   "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "18:45" },
+      { "giorno": "Giovedì",   "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "19:00 (media intensità)" },
       { "giorno": "Venerdì",   "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "20:00" }
-    ]
-  },
-  {
-    "categoria": "Fitness e Aeree",
-    "corso": "Latin Fitness",
-    "sottotitolo": "",
-    "lezioni": [
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Bernardino 45", "orario": "19:00" }
     ]
   },
   {
@@ -236,27 +227,21 @@
     "corso": "Pilates",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "10:30" },
+      { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "10:00" },
+      { "giorno": "Lunedì",    "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "10:30" },
       { "giorno": "Lunedì",    "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "19:10" },
       { "giorno": "Mercoledì", "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "19:10" },
-      { "giorno": "Giovedì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "09:30" }
+      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "19:05" },
+      { "giorno": "Giovedì",   "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "09:30" },
+      { "giorno": "Giovedì",   "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "10:00" }
     ]
   },
   {
     "categoria": "Fitness e Aeree",
-    "corso": "Posturale",
-    "sottotitolo": "",
+    "corso": "Ginnastica Posturale",
+    "sottotitolo": "Postura Positiva",
     "lezioni": [
-      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "19:00" },
-      { "giorno": "Giovedì",   "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "19:30" }
-    ]
-  },
-  {
-    "categoria": "Fitness e Aeree",
-    "corso": "Yoga",
-    "sottotitolo": "",
-    "lezioni": [
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "18:20" }
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "20:00" }
     ]
   },
   {
@@ -266,7 +251,7 @@
     "lezioni": [
       { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "19:50" },
       { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:00" },
-      { "giorno": "Venerdì",   "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:00 – 21:00" }
+      { "giorno": "Venerdì",   "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "21:00" }
     ]
   },
   {
@@ -274,20 +259,16 @@
     "corso": "Cerchio Aereo",
     "sottotitolo": "Presso Sporting Club",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "13:00" },
-      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "18:00 – 19:00" },
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "11:15 (Senior)" },
-      { "giorno": "Sabato",    "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "10:00 – 11:00" }
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "18:00" },
+      { "giorno": "Venerdì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "20:00" }
     ]
   },
   {
     "categoria": "Fitness e Aeree",
-    "corso": "Amaca Aerea",
-    "sottotitolo": "Presso Sporting Club",
+    "corso": "Heels Dance",
+    "sottotitolo": "Novità! Presso la sede di Via P. Picasso 25",
     "lezioni": [
-      { "giorno": "Lunedì",    "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "09:00" },
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "09:00" },
-      { "giorno": "Venerdì",   "città": "Legnano", "sede": "Via S. Quasimodo 18", "orario": "09:00" }
+      { "giorno": "Giovedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "21:00" }
     ]
   },
   {
@@ -295,9 +276,9 @@
     "corso": "Zumba Kids 3–5 anni",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì",   "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "16:40" },
-      { "giorno": "Mercoledì", "città": "Busto Arsizio",  "sede": "Via Del Bosco 41",  "orario": "17:20" },
-      { "giorno": "Sabato",    "città": "Legnano",        "sede": "Via P. Picasso 25", "orario": "10:30" }
+      { "giorno": "Martedì",   "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "16:40" },
+      { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "17:20" },
+      { "giorno": "Sabato",    "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "10:30" }
     ]
   },
   {
@@ -305,9 +286,25 @@
     "corso": "Zumba Kids 6–11 anni",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì",   "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "18:20" },
+      { "giorno": "Martedì",   "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "17:30" },
       { "giorno": "Mercoledì", "città": "Busto Arsizio", "sede": "Via Del Bosco 41",  "orario": "18:10" },
       { "giorno": "Giovedì",   "città": "Legnano",       "sede": "Via P. Picasso 25", "orario": "18:00" }
+    ]
+  },
+  {
+    "categoria": "Bambini e Ragazzi",
+    "corso": "Zumba Teen 12–16 anni",
+    "sottotitolo": "",
+    "lezioni": [
+      { "giorno": "Martedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "18:20" }
+    ]
+  },
+  {
+    "categoria": "Bambini e Ragazzi",
+    "corso": "Commerciale Teen 12–16 anni",
+    "sottotitolo": "",
+    "lezioni": [
+      { "giorno": "Giovedì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "17:00" }
     ]
   },
   {
@@ -315,13 +312,13 @@
     "corso": "Latin Style Kids 6–11 anni",
     "sottotitolo": "",
     "lezioni": [
-      { "giorno": "Martedì",   "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "17:30 (1° anno)" },
-      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "17:30 (2° anno)" }
+      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "17:30 (1° anno)" },
+      { "giorno": "Mercoledì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "18:20 (2° anno)" }
     ]
   },
   {
     "categoria": "Bambini e Ragazzi",
-    "corso": "Latin Style Ragazzi 12–16 anni",
+    "corso": "Latin Style Ragazze 12–16 anni",
     "sottotitolo": "",
     "lezioni": [
       { "giorno": "Venerdì", "città": "Legnano", "sede": "Via P. Picasso 25", "orario": "17:30 (1° anno)" },

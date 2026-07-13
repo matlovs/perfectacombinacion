@@ -95,8 +95,8 @@ const categories = [
   { name: 'Area Latina',            icon: 'fas fa-fire',    description: 'Salsa, Bachata e ritmi caraibici dal livello base all\'avanzato.' },
   { name: 'Tango Argentino',        icon: 'fas fa-heart',   description: 'Eleganza e passione con il Maestro Alessandro Antonucci.' },
   { name: 'Liscio e Ballo da Sala', icon: 'fas fa-music',   description: 'Valzer, liscio e ballo da sala per tutti i livelli.' },
-  { name: 'Balli di Gruppo',        icon: 'fas fa-users',   description: 'Country Line Dance, Boogie Woogie e balli di gruppo.' },
-  { name: 'Fitness e Aeree',        icon: 'fas fa-dumbbell',description: 'Zumba, Pilates, Yoga, Pole Dance e discipline aeree.' },
+  { name: 'Balli di Gruppo',        icon: 'fas fa-users',   description: 'Balli di gruppo per tutti i livelli, Boogie Woogie e Swing.' },
+  { name: 'Fitness e Aeree',        icon: 'fas fa-dumbbell',description: 'Zumba, Pilates, Posturale, Pole Dance, Cerchio Aereo e Heels Dance.' },
   { name: 'Bambini e Ragazzi',      icon: 'fas fa-child',   description: 'Corsi dedicati ai più giovani, dai 3 ai 16 anni.' },
 ]
 

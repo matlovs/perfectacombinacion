@@ -42,9 +42,9 @@ const locations = [
   },
   {
     city: 'Legnano',
-    address: 'Via S. Bernardino 25',
+    address: 'Via S. Bernardino 45',
     name: 'Attitude Danza',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Via+S.+Bernardino+25,+Legnano',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Via+S.+Bernardino+45,+Legnano',
   },
   {
     city: 'Busto Arsizio',
