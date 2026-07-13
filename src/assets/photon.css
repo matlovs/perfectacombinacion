@@ -266,21 +266,102 @@ strong {
 /* ===== ANNOUNCEMENT BANNER ===== */
 
 #announcement {
-  background: linear-gradient(90deg, var(--color-primary) 0%, #e67e22 100%);
-  padding: 2.5rem 2rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+  padding: 3rem 2rem;
   text-align: center;
+}
+
+/* Bagliore radiale animato di sfondo */
+#announcement::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 130%;
+  padding-bottom: 130%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.12) 35%, transparent 65%);
+  pointer-events: none;
+  animation: announcement-glow 7s ease-in-out infinite;
+}
+
+@keyframes announcement-glow {
+  0%, 100% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.6; }
+  50%      { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+}
+
+#announcement .inner {
+  position: relative;
+  z-index: 1;
+}
+
+.season-badge {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.35rem 1rem;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
 }
 
 #announcement .inner h2 {
   color: #fff;
-  font-size: 1.6rem;
-  margin-bottom: 0.5rem;
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+#announcement .inner h4 {
+  display: inline-block;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  /* Riflesso di luce ritagliato sulle sole lettere */
+  color: #fff; /* fallback per browser senza background-clip: text */
+  background: linear-gradient(
+    100deg,
+    rgba(255,255,255,0.55) 0%,
+    rgba(255,255,255,0.55) 40%,
+    #ffffff 50%,
+    rgba(255,255,255,0.55) 60%,
+    rgba(255,255,255,0.55) 100%
+  );
+  background-size: 200% 100%;
+  background-position: 150% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: announcement-shimmer 4s ease-in-out infinite;
+}
+
+@keyframes announcement-shimmer {
+  0%        { background-position: 150% 0; }
+  40%, 100% { background-position: -50% 0; }
 }
 
 #announcement .inner p {
   color: rgba(255,255,255,0.9);
   margin-bottom: 0;
   font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #announcement::before {
+    animation: none;
+  }
+  #announcement .inner h4 {
+    animation: none;
+    background: none;
+    -webkit-text-fill-color: #fff;
+    color: #fff;
+  }
 }
 
 #announcement .details {
