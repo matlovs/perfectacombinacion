@@ -62,7 +62,8 @@ const socials = [
 <style scoped>
 #footer {
   position: relative;
-  background: #111111;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-line);
   overflow: hidden;
 }
 
@@ -135,7 +136,7 @@ const socials = [
 }
 
 .brand-col p {
-  color: rgba(255,255,255,0.5);
+  color: var(--color-text-subtle);
   font-size: 0.85rem;
   line-height: 1.6;
   margin-bottom: 1rem;
@@ -150,8 +151,8 @@ const socials = [
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  border: 1px solid rgba(255,255,255,0.15);
-  color: rgba(255,255,255,0.6);
+  border: 1px solid var(--color-line-strong);
+  color: var(--color-text-muted);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -163,7 +164,7 @@ const socials = [
 .footer-social a:hover {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 
 /* ---- Colonne ---- */
@@ -188,7 +189,7 @@ const socials = [
 }
 
 .footer-col ul li a {
-  color: rgba(255,255,255,0.5);
+  color: var(--color-text-subtle);
   text-decoration: none;
   font-size: 0.85rem;
   transition: color 0.2s;
@@ -201,7 +202,7 @@ const socials = [
   display: flex;
   align-items: flex-start;
   gap: 0.6rem;
-  color: rgba(255,255,255,0.5);
+  color: var(--color-text-subtle);
   font-size: 0.85rem;
 }
 
@@ -213,7 +214,7 @@ const socials = [
 }
 
 .contact-list li a {
-  color: rgba(255,255,255,0.5);
+  color: var(--color-text-subtle);
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -226,11 +227,11 @@ const socials = [
   z-index: 1;
   text-align: center;
   padding: 0.4rem 2rem;
-  border-top: 1px solid rgba(255,255,255,0.06);
+  border-top: 1px solid var(--color-line);
 }
 
 .footer-bottom p {
-  color: rgba(255,255,255,0.25);
+  color: var(--color-text-subtle);
   font-size: 0.8rem;
   margin: 0;
 }
@@ -242,7 +243,7 @@ const socials = [
 .footer-cookie-btn {
   background: none;
   border: none;
-  color: rgba(255,255,255,0.2);
+  color: var(--color-text-subtle);
   font-family: inherit;
   font-size: 0.75rem;
   cursor: pointer;

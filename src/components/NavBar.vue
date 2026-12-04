@@ -1,6 +1,8 @@
 <template>
-  <header id="navbar" :style="{ background: bgColor }">
-    <a href="#header" class="brand" aria-label="Torna all'inizio – Perfecta Combinación">Perfecta Combinacion</a>
+  <header id="navbar" :style="{ background: bgColor, boxShadow: shadow }">
+    <a href="#header" class="brand" aria-label="Torna all'inizio – Perfecta Combinación">
+      <img src="/images/logo_dark-300x105.png" alt="" width="300" height="105" />
+    </a>
     <nav aria-label="Navigazione principale">
       <a v-for="link in links" :key="link.href" :href="link.href">{{ link.label }}</a>
     </nav>
@@ -17,7 +19,8 @@ const links = [
   { href: '#contact', label: 'Contatti' },
 ]
 
-const bgColor = ref('rgba(17,17,17,0)')
+const bgColor = ref('rgba(15,14,17,0)')
+const shadow = ref('none')
 
 let ticking = false
 function onScroll() {
@@ -27,7 +30,8 @@ function onScroll() {
     const hero = document.getElementById('header')
     if (hero) {
       const progress = Math.min(window.scrollY / hero.offsetHeight, 1)
-      bgColor.value = `rgba(17,17,17,${progress * 0.95})`
+      bgColor.value = `rgba(15,14,17,${progress * 0.96})`
+      shadow.value = progress >= 1 ? '0 1px 0 rgba(255,255,255,0.08)' : 'none'
     }
     ticking = false
   })

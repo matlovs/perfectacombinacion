@@ -287,8 +287,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 }
 
 .teacher-tags .tag {
-  background: rgba(244, 80, 165, 0.15);
-  color: #f450a5;
+  background: rgba(244, 80, 165, 0.12);
+  color: #ff8cc6;
   border: 1px solid rgba(244, 80, 165, 0.3);
   border-radius: 999px;
   padding: 0.25rem 0.85rem;

@@ -55,24 +55,40 @@
                 </div>
 
                 <transition name="fade" mode="out-in">
-                  <div v-if="selectedSchedule" :key="selectedCorso" ref="scheduleRef">
-                    <p v-if="selectedSchedule.sottotitolo" class="schedule-subtitle">
-                      {{ selectedSchedule.sottotitolo }}
-                    </p>
-                    <div class="schedule-grid">
-                      <div class="schedule-card" v-for="(slots, giorno) in groupedByDay" :key="giorno">
-                        <div class="schedule-card-top">
-                          <span class="giorno">{{ giorno }}</span>
-                        </div>
-                        <div class="schedule-slot" v-for="(slot, i) in slots" :key="i">
-                          <span class="orario">{{ slot.orario }}</span>
-                          <a class="slot-location" :href="mapsUrl(slot)" target="_blank" rel="noopener">
-                            <span class="citta"><i class="fas fa-map-marker-alt"></i> {{ slot.città }}</span>
-                            <span class="sede">{{ slot.sede }}</span>
-                          </a>
-                        </div>
-                      </div>
+                  <div v-if="selectedSchedule" :key="selectedCorso" class="week-schedule">
+                    <div class="week-head">
+                      <h3>{{ selectedSchedule.corso }}</h3>
+                      <p v-if="selectedSchedule.sottotitolo" class="week-subtitle">
+                        {{ selectedSchedule.sottotitolo }}
+                      </p>
                     </div>
+                    <ol class="week">
+                      <li
+                        v-for="day in DAY_ORDER"
+                        :key="day"
+                        class="week-day"
+                        :class="{ 'week-day--empty': !groupedByDay[day] }"
+                      >
+                        <span class="week-day-name">
+                          <span class="long">{{ day }}</span><span class="short" aria-hidden="true">{{ day.slice(0, 3) }}</span>
+                        </span>
+                        <template v-if="groupedByDay[day]">
+                          <a
+                            v-for="(slot, i) in groupedByDay[day]"
+                            :key="i"
+                            class="week-slot"
+                            :href="mapsUrl(slot)"
+                            target="_blank"
+                            rel="noopener"
+                          >
+                            <span class="week-time">{{ slot.orario }}</span>
+                            <span class="week-venue">{{ slot.sede }}</span>
+                            <span class="week-city"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ slot.città }}</span>
+                          </a>
+                        </template>
+                        <span v-else class="week-none" aria-label="Nessuna lezione">—</span>
+                      </li>
+                    </ol>
                   </div>
                   <p v-else class="schedule-hint">Seleziona un corso per vedere giorni, sedi e orari.</p>
                 </transition>
@@ -118,15 +134,16 @@ const selectedSchedule = computed(() =>
   schedule.find(s => s.corso === selectedCorso.value) ?? null
 )
 const groupedByDay = computed(() => {
-  if (!selectedSchedule.value) return {}
   const groups = {}
+  if (!selectedSchedule.value) return groups
   for (const l of selectedSchedule.value.lezioni) {
     if (!groups[l.giorno]) groups[l.giorno] = []
     groups[l.giorno].push({ orario: l.orario, città: l.città, sede: l.sede })
   }
-  return Object.fromEntries(
-    DAY_ORDER.filter(d => groups[d]).map(d => [d, groups[d]])
-  )
+  for (const slots of Object.values(groups)) {
+    slots.sort((a, b) => a.orario.localeCompare(b.orario))
+  }
+  return groups
 })
 
 function selectCategory(name) {
@@ -161,10 +178,16 @@ function mapsUrl(slot) {
   flex: 1 1 calc(33.333% - 1.5rem);
   min-width: 0;
   overflow: hidden;
-  margin: 0.75rem;
+  /* Il wrapper ritaglia il contenuto (serve all'animazione di chiusura): il padding
+     verticale lascia alla card lo spazio per sollevarsi in hover senza perdere il bordo. */
+  --card-gap: 0.75rem;
+  --card-lift: 6px;
+  margin: calc(var(--card-gap) - var(--card-lift)) var(--card-gap);
+  padding: var(--card-lift) 0;
   transition: flex-basis 0.5s cubic-bezier(0.4, 0, 0.2, 1),
               flex-grow   0.5s cubic-bezier(0.4, 0, 0.2, 1),
-              margin      0.5s cubic-bezier(0.4, 0, 0.2, 1);
+              margin      0.5s cubic-bezier(0.4, 0, 0.2, 1),
+              padding     0.5s cubic-bezier(0.4, 0, 0.2, 1);
   will-change: flex-basis, margin;
 }
 
@@ -172,6 +195,7 @@ function mapsUrl(slot) {
   flex: 0 0 0% !important;
   flex-grow: 0 !important;
   margin: 0 !important;
+  padding: 0 !important;
   max-height: 0 !important;
 }
 
@@ -247,15 +271,159 @@ function mapsUrl(slot) {
 .fade-enter-active, .fade-leave-active { transition: opacity 0.2s ease; }
 .fade-enter-from, .fade-leave-to       { opacity: 0; }
 
-.slot-location {
-  text-decoration: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-  transition: opacity 0.2s ease;
+/* Orari: la settimana come asse continuo da lunedì a domenica */
+.week-schedule {
+  text-align: left;
 }
 
-.slot-location:hover {
-  opacity: 0.75;
+.week-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.week-head h3 {
+  color: #fff;
+  font-size: clamp(1.6rem, 3.2vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.week-head .week-subtitle {
+  color: var(--color-text-subtle);
+  font-size: 1rem;
+  font-style: italic;
+  margin: 0;
+}
+
+.week {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-top: 3px solid var(--color-primary);
+}
+
+.week-day {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 9rem;
+  padding: 0.85rem 0.3rem 0.5rem 0.6rem;
+  border-left: 1px dashed rgba(255,255,255,0.14);
+}
+
+.week-day:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.week-day-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #fff;
+}
+
+.week-day-name .long { display: none; }
+
+.week-day--empty .week-day-name,
+.week-none {
+  color: rgba(255,255,255,0.3);
+}
+
+.week-slot {
+  display: grid;
+  gap: 0.15rem;
+  margin-inline: -0.45rem;
+  padding: 0.4rem 0.45rem 0.45rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.week-slot:hover {
+  background: rgba(255,255,255,0.07);
+}
+
+.week-time {
+  font-size: 1.65rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-primary);
+}
+
+.week-venue {
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+
+.week-city {
+  font-size: 0.82rem;
+  color: var(--color-text-subtle);
+}
+
+.week-city i {
+  font-size: 0.85em;
+  margin-right: 0.2rem;
+}
+
+/* Sotto i 1100px la settimana si impila: un giorno per riga, solo quelli con lezioni */
+@media (max-width: 1100px) {
+  .week { grid-template-columns: 1fr; }
+
+  .week-day {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1.25rem;
+    min-height: 0;
+    padding: 0.85rem 0;
+    border-left: 0;
+  }
+
+  .week-day:not(.week-day--empty) ~ .week-day {
+    border-top: 1px dashed rgba(255,255,255,0.14);
+  }
+
+  .week-day--empty { display: none; }
+
+  .week-day-name {
+    flex: none;
+    width: 7.5rem;
+  }
+
+  .week-day-name .long { display: inline; }
+  .week-day-name .short { display: none; }
+
+  .week-slot {
+    margin: 0;
+    min-width: 12rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .week-day-name { width: 100%; }
+
+  .week-slot {
+    width: 100%;
+    grid-template-columns: auto 1fr;
+    column-gap: 0.9rem;
+    padding-inline: 0;
+  }
+
+  .week-time {
+    grid-row: span 2;
+    font-size: 1.5rem;
+  }
 }
 </style>

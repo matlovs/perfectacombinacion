@@ -251,7 +251,7 @@ const showPolicyModal = ref(false)
   pointer-events: all;
   max-width: 820px;
   margin: 0 auto;
-  background: #161616;
+  background: var(--color-surface);
   border: 1px solid rgba(244, 80, 165, 0.2);
   border-radius: 10px;
   box-shadow:
@@ -312,7 +312,7 @@ const showPolicyModal = ref(false)
 }
 
 .cookie-link-btn:hover {
-  color: #d63d8f;
+  color: #ff6db7;
 }
 
 /* ===== DETAILS ===== */
@@ -439,13 +439,13 @@ const showPolicyModal = ref(false)
 
 .cookie-btn-primary {
   background: #f450a5;
-  color: #fff;
+  color: #1c0812;
   border-color: #f450a5;
 }
 
 .cookie-btn-primary:hover {
-  background: #d63d8f;
-  border-color: #d63d8f;
+  background: #ff6db7;
+  border-color: #ff6db7;
 }
 
 .cookie-btn-outline {
@@ -495,7 +495,7 @@ const showPolicyModal = ref(false)
 }
 
 .privacy-modal {
-  background: #161616;
+  background: var(--color-surface);
   border: 1px solid rgba(244, 80, 165, 0.18);
   border-radius: 12px;
   width: 100%;
@@ -595,7 +595,7 @@ const showPolicyModal = ref(false)
 }
 
 .privacy-modal-body a:hover {
-  color: #d63d8f;
+  color: #ff6db7;
 }
 
 .policy-table {
